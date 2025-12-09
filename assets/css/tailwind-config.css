@@ -1,0 +1,40 @@
+/* Tailwind CSS Configuration và Custom Styles */
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@3/base.min.css');
+
+/* Modern Luxury Color Scheme */
+:root {
+    --color-primary: #0f172a;      /* Navy blue - chủ đạo sang trọng */
+    --color-secondary: #f59e0b;     /* Amber/Gold - điểm nhấn cao cấp */
+    --color-accent: #10b981;        /* Emerald - tươi mới */
+    --color-dark: #1e293b;          /* Slate dark */
+    --color-light: #f8fafc;         /* Slate light */
+}
+
+/* Premium Gradient Utilities */
+.gradient-primary {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.gradient-luxury {
+    background: linear-gradient(135deg, #0f172a 0%, #334155 50%, #0f172a 100%);
+}
+
+.gradient-gold {
+    background: linear-gradient(to right, #f59e0b, #fbbf24, #f59e0b);
+}
+
+.gradient-emerald {
+    background: linear-gradient(to right, #059669, #10b981, #34d399);
+}
+
+.gradient-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+}
+
+.gradient-footer {
+    background: linear-gradient(to bottom right, #020617, #0f172a, #1e293b);
+}
+
+.gradient-card {
+    background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
